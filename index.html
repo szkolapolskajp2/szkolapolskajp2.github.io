@@ -52,11 +52,15 @@
         <!-- Navbar End -->
         <!-- <a class="btn btn-link mt-1 py-3 px-5" target="_blank" href="https://photos.google.com/share/AF1QipOaMJDh-hlcv4XFdxqVYwc_Ytnsq7REJ-lyO6eDpUwxAhNMX9oYzMMVtM46Pf6lqw/photo/AF1QipPmdV4iDPUQZ9iQtBrT84s4MQlT59SmrKv_BtIz?key=aGhRYV9xanBxMDNxTW42UFAzZXJvS3hiSzlsVGtR">Księga Jubileuszowa 2006-2026!</a> -->
 
+        <style>
+          #close-alert:checked + .alert-info {display: none;}
+        </style>
+        <input type="checkbox" id="close-alert" class="d-none">
         <div class="alert-info pt-2 text-center">
-  <strong>Juz 20 Lat!</strong> W tym roku nasza szkola obchodzi rocznicę dwudziestoletnią:
-  <a class="btn btn-link" target="_blank" href="https://photos.google.com/share/AF1QipOaMJDh-hlcv4XFdxqVYwc_Ytnsq7REJ-lyO6eDpUwxAhNMX9oYzMMVtM46Pf6lqw/photo/AF1QipPmdV4iDPUQZ9iQtBrT84s4MQlT59SmrKv_BtIz?key=aGhRYV9xanBxMDNxTW42UFAzZXJvS3hiSzlsVGtR">Księga Jubileuszowa 2006-2026</a>
-
-</div>
+          <strong>Juz 20 Lat!</strong> W tym roku nasza szkola obchodzi rocznicę dwudziestoletnią:
+          <a class="btn btn-link" target="_blank" href="https://photos.google.com/share/AF1QipOaMJDh-hlcv4XFdxqVYwc_Ytnsq7REJ-lyO6eDpUwxAhNMX9oYzMMVtM46Pf6lqw/photo/AF1QipPmdV4iDPUQZ9iQtBrT84s4MQlT59SmrKv_BtIz?key=aGhRYV9xanBxMDNxTW42UFAzZXJvS3hiSzlsVGtR">Księga Jubileuszowa 2006-2026</a>
+          <label for="close-alert" class="btn-close" aria-label="Close" style="cursor: pointer;">X</label>
+        </div>
         <!-- Header Start -->
         <div class="container-fluid bg-primary px-0 px-md-5 mb-5">
             <div class="row align-items-center px-3">
@@ -69,9 +73,9 @@
                     </div>
                     <div class="ml-3">
                         <a class="btn btn-secondary" href="pdf/regulamin.pdf">Regulamin Ucznia</a>
-                        </br>
+                        <br/>
                         <a class="btn btn-secondary mt-2" href="pdf/regulamin_szkolny.pdf">Regulamin Szkolny</a>
-                        </br>
+                        <br/>
                         <a class="btn btn-secondary mt-2" href="pdf/regulamin_rodzic_klasy.pdf">Regulamin Rodzica Klasowego</a>
                     </div>
                     <div class="pt-4">
@@ -579,6 +583,6 @@
         <script src="js/register.js?v=3"></script>
         <script src="js/newsletter.js"></script>
 
-        <div id="myModal" class="modal" tabindex="-1" role="dialog">
+        <div id="myModal" class="modal" tabindex="-1" role="dialog"></div>
     </body>
 </html>
