@@ -26,7 +26,7 @@
                  </button>
                  </div>
                  <div class="modal-body">
-                    ${modal.url[0] === '/'
+                    ${modal.webpage
                       ? `<iframe style="width:100%;border:none;height:75vh;" src="${modal.url}" title="${modal.title}"></iframe>`
                       : `<img style="width:100%;" src="${modal.url}"/>`
                     }
